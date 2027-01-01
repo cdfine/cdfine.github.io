@@ -1,6 +1,6 @@
 import { Trans } from 'react-i18next'
-import { Link } from 'react-router'
 
+import { ExternalLink } from '@/components/external-link/external-link'
 import { designer } from '@/config/designer'
 import { TranslationKeys } from '@/locales/translation-keys'
 
@@ -12,10 +12,8 @@ export const Designer = () => {
         values={{ name: designer.name }}
         components={{
           website: (
-            <Link
+            <ExternalLink
               to={designer.url}
-              target="_blank"
-              rel="noopener noreferrer"
               className="underline hover:text-foreground"
             />
           ),

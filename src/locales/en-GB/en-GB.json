@@ -17,7 +17,43 @@
   },
   "teaching": {
     "title": "Teaching & Mentoring",
-    "description": "Coming soon."
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "description": "My interest in individual differences in perceptual processing is rooted in the recognition of human diversity and the desire to help people gain insights into their roles in the world. As a result, I am equally as passionate about mentorship and transformational teaching as I am about scientific rigour. As a teacher and peer mentor, I am guided by the following three principles:",
+      "enthusiasm": {
+        "title": "Enthusiasm",
+        "description": "I aim to inspire students/mentees to pursue their goals, and feel encouraged about their potential for advancement.",
+        "affirmations": "Balance critique with affirmations",
+        "joy": "Instil moments of joy into our work",
+        "gratitude": "Express gratitude for others' contributions"
+      },
+      "compassion": {
+        "title": "Compassion",
+        "description": "I aim to treat students/mentees as whole people, not only from the shoulders up, acknowledging that students/mentees are whole people who enter with their own background experiences, biases, and needs that may differ from my own.",
+        "welcoming": "Be welcoming and inclusive of mentees from any background",
+        "nonJudgmental": "Be non-judgemental of new ideas",
+        "growthMindset": "Encourage a growth mindset"
+      },
+      "contentKnowledge": {
+        "title": "Content Knowledge",
+        "description": "I aim to be open and transparent with the knowledge that I have, and seek resources to help my students/mentees achieve their goals.",
+        "critique": "Offer informed critique and skill-building resources",
+        "transparency": "Demonstrate transparency about the aims and processes of our projects",
+        "network": "Serve as a connection point for my professional network"
+      }
+    },
+    "experience": {
+      "title": "Teaching Experience",
+      "description": "I've served as a Teaching Assistant/Doctoral Tutor for the following courses:",
+      "instructor": "Dr {{name}}"
+    },
+    "materials": {
+      "title": "Teaching Materials",
+      "everydayResearchMethods": {
+        "title": "Everyday Research Methods",
+        "description": "This blog is run by Dr Beth Morling as an accompaniment to her Psychology Research Methods textbook. This guest post offers good practice for sources of information (Ch 2) and correlation/causation (Ch 3 & 8)."
+      }
+    }
   },
   "dei": {
     "title": "DEI Work",
@@ -64,7 +100,7 @@
     "blog": "Blog"
   },
   "footer": {
-    "designer": "Designed by <website>{{name}}</website>",
+    "designer": "Developed by <website>{{name}}</website>",
     "copyright": "© {{year}} {{appName}}. All rights reserved.",
     "socialLinks": {
       "ariaLabel": "Social links",

@@ -1,6 +1,6 @@
 import { Trans, useTranslation } from 'react-i18next'
-import { Link } from 'react-router'
 
+import { ExternalLink } from '@/components/external-link/external-link'
 import { TranslationKeys } from '@/locales/translation-keys'
 
 const links = {
@@ -26,18 +26,11 @@ export const Bio = () => {
           i18nKey={TranslationKeys.LandingDoctorate}
           components={{
             jamieWard: (
-              <Link
-                to={links.jamieWard}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClassName}
-              />
+              <ExternalLink to={links.jamieWard} className={linkClassName} />
             ),
             synaesthesiaGroup: (
-              <Link
+              <ExternalLink
                 to={links.synaesthesiaGroup}
-                target="_blank"
-                rel="noopener noreferrer"
                 className={linkClassName}
               />
             ),
@@ -49,12 +42,7 @@ export const Bio = () => {
           i18nKey={TranslationKeys.LandingMasters}
           components={{
             jaredMedina: (
-              <Link
-                to={links.jaredMedina}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClassName}
-              />
+              <ExternalLink to={links.jaredMedina} className={linkClassName} />
             ),
           }}
         />
@@ -64,12 +52,7 @@ export const Bio = () => {
           i18nKey={TranslationKeys.LandingLabManager}
           components={{
             davidBrang: (
-              <Link
-                to={links.davidBrang}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClassName}
-              />
+              <ExternalLink to={links.davidBrang} className={linkClassName} />
             ),
           }}
         />

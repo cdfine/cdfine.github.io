@@ -16,7 +16,37 @@ export const TranslationKeys = {
   ResearchDescription: 'research.description',
 
   TeachingTitle: 'teaching.title',
-  TeachingDescription: 'teaching.description',
+  TeachingPhilosophyTitle: 'teaching.philosophy.title',
+  TeachingPhilosophyDescription: 'teaching.philosophy.description',
+  TeachingEnthusiasmTitle: 'teaching.philosophy.enthusiasm.title',
+  TeachingEnthusiasmDescription: 'teaching.philosophy.enthusiasm.description',
+  TeachingEnthusiasmAffirmations: 'teaching.philosophy.enthusiasm.affirmations',
+  TeachingEnthusiasmJoy: 'teaching.philosophy.enthusiasm.joy',
+  TeachingEnthusiasmGratitude: 'teaching.philosophy.enthusiasm.gratitude',
+  TeachingCompassionTitle: 'teaching.philosophy.compassion.title',
+  TeachingCompassionDescription: 'teaching.philosophy.compassion.description',
+  TeachingCompassionWelcoming: 'teaching.philosophy.compassion.welcoming',
+  TeachingCompassionNonJudgmental:
+    'teaching.philosophy.compassion.nonJudgmental',
+  TeachingCompassionGrowthMindset:
+    'teaching.philosophy.compassion.growthMindset',
+  TeachingContentKnowledgeTitle: 'teaching.philosophy.contentKnowledge.title',
+  TeachingContentKnowledgeDescription:
+    'teaching.philosophy.contentKnowledge.description',
+  TeachingContentKnowledgeCritique:
+    'teaching.philosophy.contentKnowledge.critique',
+  TeachingContentKnowledgeTransparency:
+    'teaching.philosophy.contentKnowledge.transparency',
+  TeachingContentKnowledgeNetwork:
+    'teaching.philosophy.contentKnowledge.network',
+  TeachingExperienceTitle: 'teaching.experience.title',
+  TeachingExperienceDescription: 'teaching.experience.description',
+  TeachingExperienceInstructor: 'teaching.experience.instructor',
+  TeachingMaterialsTitle: 'teaching.materials.title',
+  TeachingEverydayResearchMethodsTitle:
+    'teaching.materials.everydayResearchMethods.title',
+  TeachingEverydayResearchMethodsDescription:
+    'teaching.materials.everydayResearchMethods.description',
 
   DeiTitle: 'dei.title',
   DeiDescription: 'dei.description',
