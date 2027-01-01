@@ -55,7 +55,8 @@ export const TranslationKeys = {
   CoachingDescription: 'coaching.description',
 
   BlogTitle: 'blog.title',
-  BlogDescription: 'blog.description',
+
+  BlueskyError: 'bluesky.error',
 
   ContactTitle: 'contact.title',
   ContactNameLabel: 'contact.name.label',

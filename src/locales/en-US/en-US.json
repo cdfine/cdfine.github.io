@@ -64,8 +64,10 @@
     "description": "Coming soon."
   },
   "blog": {
-    "title": "Blog",
-    "description": "Coming soon."
+    "title": "Blog"
+  },
+  "bluesky": {
+    "error": "Bluesky posts couldn't be loaded. Please try again later."
   },
   "contact": {
     "title": "Contact Me",

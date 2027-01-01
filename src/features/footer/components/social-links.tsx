@@ -12,6 +12,7 @@ import type { ParseKeys } from 'i18next'
 import { useTranslation } from 'react-i18next'
 
 import { IconLink } from '@/components/icon-link/icon-link'
+import { bluesky } from '@/config/bluesky'
 import { TranslationKeys } from '@/locales/translation-keys'
 
 const socialLinks: {
@@ -27,7 +28,7 @@ const socialLinks: {
     openInNewTab: false,
   },
   {
-    to: 'https://bsky.app/profile/carlifine.bsky.social',
+    to: bluesky.url,
     icon: faBluesky,
     label: TranslationKeys.FooterSocialLinksBluesky,
   },

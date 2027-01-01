@@ -1,0 +1,12 @@
+.bluesky-embed {
+  --font-size: 16px;
+  --font-family: inherit;
+  --max-feed-height: none;
+  --text-primary: var(--card-foreground);
+  --text-secondary: var(--muted-foreground);
+  --text-link: var(--primary);
+  --background-primary: var(--card);
+  --background-secondary: var(--muted);
+  --divider: var(--border);
+  --divider-hover: var(--primary);
+}
