@@ -2,10 +2,12 @@ import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 
 import { paths } from '@/config/paths'
+import { useDocumentTitle } from '@/hooks/use-document-title'
 import { TranslationKeys } from '@/locales/translation-keys'
 
 export const NotFoundRoute = () => {
   const { t } = useTranslation()
+  useDocumentTitle(TranslationKeys.NotFoundTitle)
 
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-4">
