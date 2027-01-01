@@ -13,12 +13,10 @@
         const theme = localStorage.getItem('theme')
         if (theme) {
           root.dataset.theme = theme
-          root.dataset.mode = localStorage.getItem('theme-mode') ?? 'light'
         } else {
           // Must match systemThemes in src/config/themes.ts
           const isDark = matchMedia('(prefers-color-scheme: dark)').matches
           root.dataset.theme = isDark ? 'pink-pony-club' : 'midwest-princess'
-          root.dataset.mode = isDark ? 'dark' : 'light'
         }
       } catch {}
     </script>

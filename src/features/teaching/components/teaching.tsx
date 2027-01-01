@@ -11,7 +11,7 @@ export const Teaching = () => {
   const { t } = useTranslation()
 
   return (
-    <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 py-6 sm:py-10 md:gap-20 md:py-16">
+    <div className="flex flex-col gap-14 py-6 sm:py-10 md:gap-20 md:py-16">
       <PageTitle>{t(TranslationKeys.TeachingTitle)}</PageTitle>
       <Philosophy />
       <Experience />

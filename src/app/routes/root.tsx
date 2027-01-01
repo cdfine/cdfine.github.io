@@ -1,4 +1,4 @@
-import { Outlet } from 'react-router'
+import { Outlet, ScrollRestoration } from 'react-router'
 
 import { MainLayout } from '@/components/layouts/main-layout'
 import { Footer } from '@/features/footer/components/footer'
@@ -8,6 +8,7 @@ export const RootLayout = () => {
   return (
     <MainLayout header={<Navbar />} footer={<Footer />}>
       <Outlet />
+      <ScrollRestoration />
     </MainLayout>
   )
 }

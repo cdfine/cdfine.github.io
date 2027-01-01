@@ -1,10 +1,10 @@
 import { useTranslation } from 'react-i18next'
 
-import { Dropdown } from '@/components/dropdown/dropdown'
+import { Dropdown } from '@/components/form/dropdown'
 import { Form } from '@/components/form/form'
 import { SubmitButton } from '@/components/form/submit-button'
-import { TextArea } from '@/components/text-area/text-area'
-import { TextBox } from '@/components/text-box/text-box'
+import { TextArea } from '@/components/form/text-area'
+import { TextBox } from '@/components/form/text-box'
 import { TranslationKeys } from '@/locales/translation-keys'
 
 import { useContact } from '../hooks/use-contact'

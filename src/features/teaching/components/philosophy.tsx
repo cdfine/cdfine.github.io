@@ -45,7 +45,9 @@ export const Philosophy = () => {
     >
       <ul className="flex flex-col">
         {principles.map((principle) => (
-          <PrincipleItem key={principle.title} {...principle} />
+          <li key={principle.title}>
+            <PrincipleItem {...principle} />
+          </li>
         ))}
       </ul>
     </TeachingSection>

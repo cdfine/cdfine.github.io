@@ -1,6 +1,6 @@
 import type { ComponentProps } from 'react'
 
-import { type FieldProps, FormField } from '@/components/form/form-field'
+import { type FieldProps, FormField } from './form-field'
 
 type TextAreaProps = FieldProps &
   Pick<ComponentProps<'textarea'>, 'required' | 'rows'>

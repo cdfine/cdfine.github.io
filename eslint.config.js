@@ -12,7 +12,6 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 import globals from 'globals'
 import tseslint from 'typescript-eslint'
 
-// Each folder in src/features is a feature
 const features = fs
   .readdirSync(path.join(import.meta.dirname, 'src/features'), {
     withFileTypes: true,

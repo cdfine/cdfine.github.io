@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 
+import { type Theme, supportedThemes } from '@/config/themes'
 import { useTheme } from '@/hooks/use-theme'
-import { type Theme, supportedThemes } from '@/lib/theme'
 import { TranslationKeys } from '@/locales/translation-keys'
 
 const themeLabels = {

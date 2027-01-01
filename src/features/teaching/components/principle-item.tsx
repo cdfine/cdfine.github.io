@@ -15,7 +15,7 @@ export const PrincipleItem = ({
   const { t } = useTranslation()
 
   return (
-    <li className="flex flex-col gap-4 border-t py-8 md:flex-row md:gap-14 lg:gap-20">
+    <div className="flex flex-col gap-4 border-t py-8 md:flex-row md:gap-14 lg:gap-20">
       <h3 className="text-xl font-semibold md:flex-1 md:text-2xl">
         {t(title)}
       </h3>
@@ -27,6 +27,6 @@ export const PrincipleItem = ({
           ))}
         </ul>
       </div>
-    </li>
+    </div>
   )
 }

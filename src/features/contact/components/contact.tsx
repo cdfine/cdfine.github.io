@@ -10,7 +10,7 @@ export const Contact = () => {
   const { t } = useTranslation()
 
   return (
-    <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 py-6 sm:py-10 md:py-16">
+    <div className="flex flex-col gap-10 py-6 sm:py-10 md:py-16">
       <PageTitle>{t(TranslationKeys.ContactTitle)}</PageTitle>
       <ContactProvider>
         <ContactContent />

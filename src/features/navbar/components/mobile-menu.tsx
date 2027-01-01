@@ -15,7 +15,6 @@ export const MobileMenu = ({
   onToggle,
   children,
 }: PropsWithChildren<MobileMenuProps>) => {
-  // Generated so the menu's id can't clash with any other id on the page
   const menuId = useId()
   const { t } = useTranslation()
 
@@ -38,7 +37,7 @@ export const MobileMenu = ({
 
       <div
         id={menuId}
-        className={`${isOpen ? 'flex' : 'hidden'} w-full flex-col items-center gap-4 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:gap-6`}
+        className={`${isOpen ? 'flex' : 'hidden'} w-full flex-col items-center gap-4 lg:flex lg:w-auto lg:flex-1 lg:flex-row`}
       >
         {children}
       </div>

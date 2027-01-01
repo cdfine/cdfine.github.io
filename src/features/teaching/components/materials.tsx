@@ -21,10 +21,10 @@ export const Materials = () => {
         className="group rounded-2xl border bg-card p-6 text-card-foreground transition-colors hover:border-primary"
       >
         <MaterialContent
-          title={TranslationKeys.TeachingEverydayResearchMethodsTitle}
-          description={
-            TranslationKeys.TeachingEverydayResearchMethodsDescription
-          }
+          title={t(TranslationKeys.TeachingEverydayResearchMethodsTitle)}
+          description={t(
+            TranslationKeys.TeachingEverydayResearchMethodsDescription,
+          )}
         />
       </ExternalLink>
     </TeachingSection>

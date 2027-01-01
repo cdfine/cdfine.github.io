@@ -14,10 +14,8 @@ export const NavLink = ({
   return (
     <RouterNavLink
       to={to}
-      // Without `end`, "/" would match (and highlight) on every route
-      end
       className={({ isActive }) =>
-        `block rounded-md px-3 py-2 text-sm font-medium ${
+        `block rounded-md px-3 py-2 text-sm font-medium whitespace-nowrap ${
           isActive
             ? 'bg-accent text-primary'
             : 'text-muted-foreground hover:bg-accent hover:text-accent-foreground'

@@ -13,7 +13,9 @@ export const MainLayout = ({
   return (
     <div className="flex min-h-dvh flex-col">
       {header}
-      <main className="flex flex-1 flex-col p-5">{children}</main>
+      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-4 py-5">
+        {children}
+      </main>
       {footer}
     </div>
   )

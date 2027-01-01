@@ -1,12 +1,7 @@
-import { systemThemes, themeModes } from '@/config/themes'
+import { type Theme, supportedThemes, systemThemes } from '@/config/themes'
 
-export type Theme = keyof typeof themeModes
-
-export const supportedThemes = Object.keys(themeModes) as Theme[]
-
-// Must match the keys read by the inline script in index.html
+// Must match the key read by the inline script in index.html
 const themeStorageKey = 'theme'
-const themeModeStorageKey = 'theme-mode'
 
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)')
 const listeners = new Set<() => void>()
@@ -24,9 +19,9 @@ const readStoredTheme = (): Theme | null => {
   }
 }
 
-const writeStorage = (key: string, value: string) => {
+const writeStoredTheme = (theme: Theme) => {
   try {
-    localStorage.setItem(key, value)
+    localStorage.setItem(themeStorageKey, theme)
   } catch {
     // Storage can be blocked (e.g. private mode); the theme still applies
   }
@@ -37,14 +32,8 @@ let storedTheme = readStoredTheme()
 const resolveTheme = (): Theme =>
   storedTheme ?? systemThemes[darkQuery.matches ? 'dark' : 'light']
 
-// Sets the attributes theme.css keys its tokens and `dark:` variant off
 const applyTheme = () => {
-  const theme = resolveTheme()
-  const mode = themeModes[theme]
-  document.documentElement.dataset.theme = theme
-  document.documentElement.dataset.mode = mode
-  // Lets index.html set the mode before React loads
-  writeStorage(themeModeStorageKey, mode)
+  document.documentElement.dataset.theme = resolveTheme()
 }
 
 const update = () => {
@@ -56,7 +45,7 @@ export const getTheme = resolveTheme
 
 export const setTheme = (theme: Theme) => {
   storedTheme = theme
-  writeStorage(themeStorageKey, theme)
+  writeStoredTheme(theme)
   update()
 }
 

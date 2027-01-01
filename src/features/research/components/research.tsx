@@ -1,18 +1,15 @@
 import { useTranslation } from 'react-i18next'
 
+import { PageMessage } from '@/components/page-message/page-message'
 import { TranslationKeys } from '@/locales/translation-keys'
 
 export const Research = () => {
   const { t } = useTranslation()
 
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-4">
-      <h1 className="text-4xl font-bold tracking-tight">
-        {t(TranslationKeys.ResearchTitle)}
-      </h1>
-      <p className="text-muted-foreground">
-        {t(TranslationKeys.ResearchDescription)}
-      </p>
-    </div>
+    <PageMessage
+      title={t(TranslationKeys.ResearchTitle)}
+      description={t(TranslationKeys.ResearchDescription)}
+    />
   )
 }

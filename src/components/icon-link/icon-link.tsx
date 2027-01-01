@@ -3,6 +3,8 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import type { PropsWithChildren } from 'react'
 import { Link } from 'react-router'
 
+import { ExternalLink } from '@/components/external-link/external-link'
+
 interface IconLinkProps {
   to: string
   icon: IconDefinition
@@ -15,14 +17,15 @@ export const IconLink = ({
   openInNewTab = true,
   children,
 }: PropsWithChildren<IconLinkProps>) => {
+  const LinkComponent = openInNewTab ? ExternalLink : Link
+
   return (
-    <Link
+    <LinkComponent
       to={to}
-      {...(openInNewTab && { target: '_blank', rel: 'noopener noreferrer' })}
       className="inline-flex items-center gap-2 rounded-md px-2 py-1 transition-colors hover:bg-accent hover:text-accent-foreground"
     >
       <FontAwesomeIcon icon={icon} />
       <span>{children}</span>
-    </Link>
+    </LinkComponent>
   )
 }

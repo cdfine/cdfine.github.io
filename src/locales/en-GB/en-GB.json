@@ -103,6 +103,11 @@
   "form": {
     "genericError": "{{field}} is missing or invalid."
   },
+  "error": {
+    "title": "Something went wrong",
+    "description": "Please try reloading the page.",
+    "reload": "Reload page"
+  },
   "notFound": {
     "title": "404 - Not Found",
     "description": "This page does not exist.",

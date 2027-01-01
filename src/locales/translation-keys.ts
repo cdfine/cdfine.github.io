@@ -79,6 +79,10 @@ export const TranslationKeys = {
 
   FormGenericError: 'form.genericError',
 
+  ErrorTitle: 'error.title',
+  ErrorDescription: 'error.description',
+  ErrorReload: 'error.reload',
+
   NotFoundTitle: 'notFound.title',
   NotFoundDescription: 'notFound.description',
   NotFoundHomeLink: 'notFound.homeLink',

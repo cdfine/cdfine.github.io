@@ -43,17 +43,15 @@ export const Navbar = () => {
           isOpen={isMenuOpen}
           onToggle={() => setIsMenuOpen((isOpen) => !isOpen)}
         >
-          {navItems.length > 0 && (
-            <ul className="flex flex-col items-center gap-1 lg:mr-auto lg:flex-row lg:gap-2">
-              {navItems.map((item) => (
-                <li key={item.to}>
-                  <NavLink to={item.to} onClick={closeMenu}>
-                    {t(item.label)}
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
-          )}
+          <ul className="flex flex-col items-center gap-1 lg:mr-auto lg:flex-row">
+            {navItems.map((item) => (
+              <li key={item.to}>
+                <NavLink to={item.to} onClick={closeMenu}>
+                  {t(item.label)}
+                </NavLink>
+              </li>
+            ))}
+          </ul>
           <ThemeSwitcher />
         </MobileMenu>
       </nav>
