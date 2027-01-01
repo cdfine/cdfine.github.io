@@ -61,6 +61,13 @@ const createAppRouter = () =>
           },
         },
         {
+          path: paths.contact.path,
+          lazy: async () => {
+            const { ContactRoute } = await import('./routes/contact')
+            return { Component: ContactRoute }
+          },
+        },
+        {
           path: '*',
           lazy: async () => {
             const { NotFoundRoute } = await import('./routes/not-found')

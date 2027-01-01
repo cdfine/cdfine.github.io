@@ -23,7 +23,7 @@ export const MobileMenu = ({
     <>
       <button
         type="button"
-        className="rounded-md p-2 text-muted-foreground hover:bg-accent hover:text-accent-foreground md:hidden"
+        className="rounded-md p-2 text-muted-foreground hover:bg-accent hover:text-accent-foreground lg:hidden"
         aria-controls={menuId}
         aria-expanded={isOpen}
         aria-label={t(
@@ -38,7 +38,7 @@ export const MobileMenu = ({
 
       <div
         id={menuId}
-        className={`${isOpen ? 'flex' : 'hidden'} w-full flex-col items-center gap-4 md:flex md:w-auto md:flex-1 md:flex-row md:gap-6`}
+        className={`${isOpen ? 'flex' : 'hidden'} w-full flex-col items-center gap-4 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:gap-6`}
       >
         {children}
       </div>

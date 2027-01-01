@@ -12,7 +12,7 @@ export const CourseItem = ({ title, instructor, code }: CourseItemProps) => {
   const { t } = useTranslation()
 
   return (
-    <li className="flex w-full items-center justify-between gap-4 border-t py-4 md:w-[calc(50%-1.25rem)]">
+    <div className="flex h-full items-center justify-between gap-4 border-t py-4">
       <div>
         <h3 className="font-semibold">{title}</h3>
         <p className="text-sm text-muted-foreground">
@@ -26,6 +26,6 @@ export const CourseItem = ({ title, instructor, code }: CourseItemProps) => {
           {code}
         </span>
       )}
-    </li>
+    </div>
   )
 }

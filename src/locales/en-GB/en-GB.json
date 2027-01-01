@@ -67,6 +67,42 @@
     "title": "Blog",
     "description": "Coming soon."
   },
+  "contact": {
+    "title": "Contact Me",
+    "name": {
+      "label": "Name",
+      "error": "Please enter your name"
+    },
+    "email": {
+      "label": "Email address",
+      "error": "Please enter a valid email address"
+    },
+    "subject": {
+      "label": "Subject",
+      "placeholder": "Select a subject",
+      "error": "Please select a subject",
+      "options": {
+        "general": "General enquiry",
+        "research": "Research",
+        "teaching": "Teaching & Mentoring",
+        "dei": "DEI Work",
+        "coaching": "Coaching"
+      }
+    },
+    "message": {
+      "label": "Message",
+      "error": "Please enter a message"
+    },
+    "submit": "Send message",
+    "confirmation": {
+      "title": "Message sent!",
+      "description": "Thank you for getting in touch. I'll get back to you as soon as I can.",
+      "reset": "Send another message"
+    }
+  },
+  "form": {
+    "genericError": "{{field}} is missing or invalid."
+  },
   "notFound": {
     "title": "404 - Not Found",
     "description": "This page does not exist.",
@@ -97,7 +133,8 @@
     "teaching": "Teaching & Mentoring",
     "dei": "DEI Work",
     "coaching": "Coaching",
-    "blog": "Blog"
+    "blog": "Blog",
+    "contact": "Contact Me"
   },
   "footer": {
     "designer": "Developed by <website>{{name}}</website>",

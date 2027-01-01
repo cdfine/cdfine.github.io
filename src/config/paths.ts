@@ -23,4 +23,8 @@ export const paths = {
     path: '/blog',
     getHref: () => '/blog',
   },
+  contact: {
+    path: '/contact',
+    getHref: () => '/contact',
+  },
 } as const

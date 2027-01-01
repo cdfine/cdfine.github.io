@@ -34,7 +34,9 @@ export const Experience = () => {
     >
       <ul className="flex flex-wrap gap-x-10">
         {courses.map((course) => (
-          <CourseItem key={course.title} {...course} />
+          <li key={course.title} className="w-full md:w-[calc(50%-1.25rem)]">
+            <CourseItem {...course} />
+          </li>
         ))}
       </ul>
     </TeachingSection>

@@ -16,6 +16,7 @@ const navItems: { to: string; label: ParseKeys }[] = [
   { to: paths.dei.getHref(), label: TranslationKeys.NavbarDei },
   { to: paths.coaching.getHref(), label: TranslationKeys.NavbarCoaching },
   { to: paths.blog.getHref(), label: TranslationKeys.NavbarBlog },
+  { to: paths.contact.getHref(), label: TranslationKeys.NavbarContact },
 ]
 
 export const Navbar = () => {
@@ -43,7 +44,7 @@ export const Navbar = () => {
           onToggle={() => setIsMenuOpen((isOpen) => !isOpen)}
         >
           {navItems.length > 0 && (
-            <ul className="flex flex-col items-center gap-1 md:mr-auto md:flex-row md:gap-2">
+            <ul className="flex flex-col items-center gap-1 lg:mr-auto lg:flex-row lg:gap-2">
               {navItems.map((item) => (
                 <li key={item.to}>
                   <NavLink to={item.to} onClick={closeMenu}>

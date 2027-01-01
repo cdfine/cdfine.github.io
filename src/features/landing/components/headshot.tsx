@@ -8,7 +8,7 @@ export const Headshot = () => {
   const { t } = useTranslation()
 
   return (
-    <div className="relative w-56 sm:w-64 md:sticky md:top-10 md:max-w-xs md:flex-1">
+    <div className="relative">
       <div
         aria-hidden="true"
         className="absolute -inset-3 rounded-full bg-accent opacity-70 blur-2xl"
